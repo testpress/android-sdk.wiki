@@ -1,5 +1,3 @@
-# Testpress Core
-
 Testpress core helps you to integrate testpress features in your android app seamlessly.
 
 # Install
