@@ -98,4 +98,4 @@ Here, `testpress_color_primary` is the primary theme color.
 
 ## Sample App
 
-Refer the [sample app](https://github.com/testpress/android-sdk/tree/master/samples/src/main/java/in/testpress/samples/exam) for sample implementation.
+Refer the [samples app](https://github.com/testpress/android-sdk/tree/master/samples/src/main/java/in/testpress/samples/exam) for example implementation.
