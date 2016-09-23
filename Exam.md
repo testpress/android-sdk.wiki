@@ -93,3 +93,9 @@ If you want to customise the look and feel, you can override the following varia
 </resources>
 ```
 Here, `testpress_color_primary` is the primary theme color.
+
+---
+
+## Sample App
+
+Refer the [sample app](https://github.com/testpress/android-sdk/tree/master/samples/src/main/java/in/testpress/samples/exam) for sample implementation.
