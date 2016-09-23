@@ -134,4 +134,4 @@ TestpressSdk.clearActiveSession(this);
 
 ## Sample App
 
-Refer the [sample app](https://github.com/testpress/android-sdk/tree/master/samples/src/main/java/in/testpress/samples/core) for sample implementation.
+Refer the [samples app](https://github.com/testpress/android-sdk/tree/master/samples/src/main/java/in/testpress/samples/core) for example implementation.
