@@ -1,5 +1,3 @@
-# Testpress Exams SDK for Android
-
 Testpress Exams SDK helps you to integrate testpress exam features in your android app seamlessly.
 
 ## Install
