@@ -11,8 +11,9 @@ repositories {
 }
 
 dependencies {
-  compile 'com.github.testpress:core:1.0.0'
-  compile 'com.github.testpress:exam:1.0.0'
+  compile ('com.github.testpress:exam:1.0.2@aar') {
+      transitive=true
+  }
 }
 
 ```
