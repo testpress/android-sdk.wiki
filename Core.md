@@ -1,4 +1,4 @@
-Testpress core helps you to integrate testpress features in your android app seamlessly.
+Testpress core handles authentication and authorization to access other features in testpress.
 
 # Install
 
