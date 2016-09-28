@@ -1,6 +1,4 @@
-Welcome to the testpress android sdk wiki!
-
-Have a look at the documentations of testpress modules.
+Welcome to the Testpress Android SDK documentation.
 
 Testpress has two modules:
 
