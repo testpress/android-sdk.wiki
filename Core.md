@@ -20,8 +20,8 @@ dependencies {
 
 # Usage
 
-## Initialize testpress sdk
-This method will handle both sdk initialization & authentication.
+## Initialize testpress SDK
+This method will handle both SDK initialization & authentication.
 On successful initialization, TestpressSession will be stored in shared preferences.
 ```java
 public static void initialize(Context context,
@@ -34,11 +34,11 @@ public static void initialize(Context context,
 
 **Parameters:**
 - context - Current activity context.
-- baseUrl - Base url of institute.
-- userId - User's social account id (if provider is fb or google) or testpress username(for Provider.TESTPRESS).
-- accessToken - User's social account access token(if provider is fb or google) or testpress password(for Provider.TESTPRESS).
+- baseUrl - Base URL of the institute.
+- userId - User's social account id (if provider is FB or Google) or testpress username(for Provider.TESTPRESS).
+- accessToken - User's social account access token(if the provider is FB or Google) or testpress password(for Provider.TESTPRESS).
 - provider - Provider.FACEBOOK or Provider.GOOGLE or Provider.TESTPRESS.
-- callback - Callback which will be call on success or failure.
+- callback - Callback which will be called on success or failure.
 
 #### Usage example:
 
@@ -76,7 +76,7 @@ TestpressSdk.initialize(this,
 ## Check Has Active Session
 
 Check whether the active session is available in the shared preferences.
-If the session is not available, New session is to be create by initialize the sdk again.
+If the session is not available, the w session needs to be created by initializing the SDK again.
 
 ```java
  public static boolean hasActiveSession(Context context)
@@ -87,7 +87,7 @@ If the session is not available, New session is to be create by initialize the s
 
 **Returns:**
 
-boolean - True if has active session, false otherwise.
+boolean - True if has an active session, false otherwise.
 
 #### Usage example:
 
