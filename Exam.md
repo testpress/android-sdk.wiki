@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-  compile ('com.github.testpress:exam:1.0.5@aar') {
+  compile ('com.github.testpress:exam:1.0.48@aar') {
       transitive=true
   }
 }
@@ -99,4 +99,4 @@ Here, `testpress_color_primary` is the primary theme color.
 
 ## Sample App
 
-Refer the [samples app](https://github.com/testpress/android-sdk/tree/master/samples/src/main/java/in/testpress/samples/exam) for example implementation.
+Refer the [samples app](https://github.com/testpress/android-sdk/tree/1.0.48/samples/src/main/java/in/testpress/samples/exam) for example implementation.
