@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-  compile ('com.github.testpress:core:1.0.5@aar') {
+  compile ('com.github.testpress:core:1.0.48@aar') {
       transitive=true
   }
 }
@@ -24,8 +24,12 @@ dependencies {
 This method will handle both sdk initialization & authentication.
 On successful initialization, TestpressSession will be stored in shared preferences.
 ```java
-public static void initialize(Context context,  String baseUrl, String userId, String accessToken,
-                              Provider provider, TestpressCallback<TestpressSession> callback)
+public static void initialize(Context context,
+                              InstituteSettings instituteSettings,
+                              String userId,
+                              String accessToken,
+                              Provider provider,
+                              TestpressCallback<TestpressSession> callback)
 ```
 
 **Parameters:**
@@ -39,9 +43,9 @@ public static void initialize(Context context,  String baseUrl, String userId, S
 #### Usage example:
 
 ```java
-
+InstituteSettings instituteSettings = new InstituteSettings("http://demo.testpress.in");
 TestpressSdk.initialize(this,
-                        "http://demo.testpress.in",
+                        instituteSettings,
                         "1234567890123456",
                         "EAARr9TIe9j8BAIW4lNdY01vAHJ4IQ....",
                         TestpressSdk.Provider.FACEBOOK,
