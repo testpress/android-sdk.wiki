@@ -42,9 +42,9 @@ public static void show(FragmentActivity activity,
 
 ```java
 TestpressCourse.show(
-    this,
-    R,id.fragment_container,
-    TestpressSdk.getTestpressSession(this)
+        this,
+        R,id.fragment_container,
+        TestpressSdk.getTestpressSession(this)
 );
 ```
 
