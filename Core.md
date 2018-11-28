@@ -1,4 +1,4 @@
-Testpress core handles authentication and authorization to access other features in testpress.
+Testpress core handles authentication and authorization to access other features in Testpress.
 
 # Install
 
@@ -11,9 +11,7 @@ repositories {
 }
 
 dependencies {
-  compile ('com.github.testpress:core:1.0.48@aar') {
-      transitive=true
-  }
+  implementation 'com.github.testpress:core:1.3.25'
 }
 
 ```
@@ -76,7 +74,7 @@ TestpressSdk.initialize(this,
 ## Check Has Active Session
 
 Check whether the active session is available in the shared preferences.
-If the session is not available, the w session needs to be created by initializing the SDK again.
+If the session is not available, the session needs to be created by initializing the SDK again.
 
 ```java
  public static boolean hasActiveSession(Context context)
@@ -140,4 +138,4 @@ TestpressSdk.clearActiveSession(this);
 
 ## Sample App
 
-Refer the [samples app](https://github.com/testpress/android-sdk/tree/1.0.48/samples/src/main/java/in/testpress/samples/core) for example implementation.
+Refer to the [samples app](https://github.com/testpress/android-sdk/tree/v1.3.25/samples/src/main/java/in/testpress/samples/core) for example implementation.
