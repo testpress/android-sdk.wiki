@@ -28,7 +28,9 @@ There are two ways by which Testpress exams can be integrated with your applicat
 Use this method if Testpress exams view should be opened inside a container activity as a fragment. You might want to consider using this in case you have a navigation drawer and want to have an item as exams.
 
 ```java
-public static void show(FragmentActivity activity, Integer containerViewId, TestpressSession testpressSession)
+public static void show(FragmentActivity activity,
+                        Integer containerViewId,
+                        TestpressSession testpressSession)
 ```
 
 **Parameters:**
