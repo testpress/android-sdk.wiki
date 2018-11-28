@@ -35,7 +35,7 @@ public static void show(FragmentActivity activity,
 
 **Parameters:**
 - activity - Parent activity which should hold the fragment
-- containerViewId - Container view id in which the exam fragment should be embedded
+- containerViewId - Container view id in which the store fragment should be embedded
 - testpressSession - TestpressSession got from the core module
 
 ##### Usage example:
