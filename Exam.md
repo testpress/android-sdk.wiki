@@ -39,7 +39,11 @@ public static void show(FragmentActivity activity, Integer containerViewId, Test
 ##### Usage example:
 
 ```java
-TestpressExam.show(this, R,id.fragment_container, TestpressSdk.getTestpressSession(this));
+TestpressExam.show(
+        this,
+        R,id.fragment_container,
+        TestpressSdk.getTestpressSession(this)
+);
 ```
 
 ##### Note:
