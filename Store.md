@@ -41,9 +41,11 @@ public static void show(FragmentActivity activity,
 ##### Usage example:
 
 ```java
-TestpressStore.show(this,
-                    R,id.fragment_container,
-                    TestpressSdk.getTestpressSession(this));
+TestpressStore.show(
+        this,
+        R,id.fragment_container,
+        TestpressSdk.getTestpressSession(this)
+);
 ```
 
 ### 2. Open store in a new activity
