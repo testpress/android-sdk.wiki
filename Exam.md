@@ -1,4 +1,4 @@
-Testpress Exams SDK helps you to integrate testpress exam features in your android app seamlessly.
+Testpress Exams SDK helps you to integrate Testpress exam features in your android app seamlessly.
 
 ## Install
 
@@ -11,9 +11,7 @@ repositories {
 }
 
 dependencies {
-  compile ('com.github.testpress:exam:1.0.48@aar') {
-      transitive=true
-  }
+  implementation 'com.github.testpress:exam:1.3.25'
 }
 
 ```
@@ -23,11 +21,11 @@ dependencies {
 ## Usage
 
 
-There are two ways by which testpress exams can be integrated with your application.
+There are two ways by which Testpress exams can be integrated with your application.
 
 ### 1. Open exams in a fragment
 
-Use this method if testpress exams view should be opened inside a container activity as a fragment. You might want to consider using this in case you have a navigation drawer and want to have an item as exams.
+Use this method if Testpress exams view should be opened inside a container activity as a fragment. You might want to consider using this in case you have a navigation drawer and want to have an item as exams.
 
 ```java
 public static void show(FragmentActivity activity, Integer containerViewId, TestpressSession testpressSession)
@@ -60,7 +58,7 @@ super.onActivityResult(requestCode, resultCode, data)
 
 ### 2. Open exams in a new activity
 
-Use this method if you want testpress exams view to be open as a new Activity.
+Use this method if you want Testpress exams view to be open as a new Activity.
 
 ```java
 public static void show(Context context,  TestpressSession testpressSession)
@@ -79,12 +77,12 @@ TestpressExam.show(this, TestpressSdk.getTestpressSession(this));
 ```
 
 ### Note:
-- You must initialize the testpress sdk successfully using core module before using the exam module.
+- You must initialize the Testpress SDK successfully using core module before using the exam module.
 
 ---
 
 ## Custom color
-If you want to customise the look and feel, you can override the following variables in `res/color.xml` based on your requirements.
+If you want to customize the look and feel, you can override the following variables in `res/color.xml` based on your requirements.
 ```xml
 <resources>
     <color name="testpress_actionbar_background">#333399</color>
@@ -99,4 +97,4 @@ Here, `testpress_color_primary` is the primary theme color.
 
 ## Sample App
 
-Refer the [samples app](https://github.com/testpress/android-sdk/tree/1.0.48/samples/src/main/java/in/testpress/samples/exam) for example implementation.
+Refer the [samples app](https://github.com/testpress/android-sdk/tree/v1.3.25/samples/src/main/java/in/testpress/samples/exam) for example implementation.
