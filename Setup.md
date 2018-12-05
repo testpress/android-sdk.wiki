@@ -1,4 +1,5 @@
-Add the following lines to `.gradle/gradle.properties` from your home directory.
+## Update the global gradle.properties
+Add the following lines to `.gradle/gradle.properties` from your home directory(create the file if it's not available).
 
 ```properties
 # To optimize build time add these lines
@@ -20,3 +21,8 @@ POM_DEVELOPER_ID=<github-username/bintray-username>
 POM_DEVELOPER_NAME=<developer-name-to-be-displayed>
 ```
 
+## To release new SDK version
+Once you tested the SDK well & ready to publish, do the following steps.
+1. Increase the version name on `VERSION_NAME` field in project level `gradle.properties`.
+2. Run `./gradlew clean build bintrayUpload` in terminal from your project path (before that your global gradle.properties needs to be updated as mentioned above)
+3. Once its uploaded, go to https://bintray.com/testpress and check latest version is released for all modules under `Latest Activity`, if any module is not available with latest version then go to the specific module & if it shows unpublished files available warning then publish it.
