@@ -13,7 +13,7 @@ TESTPRESS_KEYSTORE_PASSWORD=<password>
 TESTPRESS_KEY_ALIAS=<alias>
 TESTPRESS_KEY_PASSWORD=<password>
 
-# To upload new SDK version to bintray via "./gradlew build bintrayUpload" add these lines
+# The following is used to publish sdk modules to github packages
 GITHUB_USERNAME=<your-github-username>
 GITHUB_ACCESS_KEY=<your-github-personal-token> # Enable write packages permission
 
